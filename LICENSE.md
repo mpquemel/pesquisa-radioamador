@@ -19,15 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-## Data source
-
-The datasets are public, published by the Brazilian federal government, and may
-be reused with attribution to the source under Decreto nº 8.777/2016 (Política
-de Dados Abertos do Poder Executivo Federal).
-Source: Anatel — Agência Nacional de Telecomunicações.
-https://www.anatel.gov.br/dadosabertos/
-
-Author: Melhym Pereira Quemel — PY1MEL — mpquemel@gmail.com
