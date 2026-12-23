@@ -95,6 +95,13 @@ oficial à Anatel nem a orientação da Agência.
 
 ---
 
+
+---
+
+## Licença
+
+MIT — veja [LICENSE.md](LICENSE.md).
+
 ## Autor
 
 **Melhym Pereira Quemel** — PY1MEL, Classe A
